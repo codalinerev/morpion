@@ -1,0 +1,36 @@
+#board {
+    display: grid;
+    width: 300px;
+    height:300px;
+    
+    color:black;
+    background-color: aquamarine;
+    border:10px;
+    border-color: blue;
+    border-width: 5px;
+    margin:5px;
+    border-style: solid;
+    grid-template-rows: repeat(3, 100px);
+    grid-template-columns: repeat(3, 100px);
+    
+    
+    
+}
+
+.case {
+    width: 90px;
+    height:90px;
+    border-color: blue;
+    background-color: blueviolet;
+    border-width: 5px;
+    border-style: solid;
+
+
+}
+
+#gui {
+    width: 300px;
+    height:100px;
+    background-color:lightcoral;
+
+}
