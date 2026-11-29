@@ -32,8 +32,17 @@
     width: 300px;
     height:100px;
     background-color:lightcoral;
+    margin-left: 10px;;
 
 }
 .active {
     background-color: blanchedalmond;
+}
+#welcome {
+    width:500px;
+    height:100px;
+    margin-left: 100px;
+    margin-top: 100px;;
+   
+    font-size: 30px;
 }
