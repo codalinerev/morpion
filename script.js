@@ -47,7 +47,7 @@ function endGame() {
         winner= "player2 with symbol "+ symbols[1];  
     }
     else winner= "player1 with symbol "+ symbols[0];  
-    msgPlayerGui.textContent = "winner is "+ winner;
+    msgPlayerGui.textContent = "winner is "+ winner + " (still working on it)";
     setTimeout(()=>{playAgain();}, 1000);
     
 
