@@ -2,9 +2,9 @@
 
 
 const gameboard = document.getElementById('board');
-const welcomeDiv = document.getElementById('welcome trop stylé');
+const welcomeDiv = document.getElementById('welcome');
 const welcomeText = "Welcome ! This game is about aligning 3 symbols in a row, column or diagonal.Each player has a symbol (X or O). You need to click in the box you want to mark with your symbol.Once there are 3 symbols aligned, the player who does it first, wins the game. If you want to play again, don't leave the page, just click again and this will keep the score.Enjoy!";
-welcomeDiv.textContent = "welcome";
+welcomeDiv.textContent = "welcome trop stylé";
 console.log("board: "+ gameboard);
 const menu = document.getElementById('gui');
 let msgPlayerGui = document.getElementById('msgPlaying');
